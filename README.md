@@ -32,14 +32,14 @@ Himanshu Sahni
 ![Bluesky](https://img.shields.io/badge/Bluesky-1185FE?style=for-the-badge&logo=bluesky&logoColor=white)
 ![Product Hunt](https://img.shields.io/badge/Product_Hunt-DA552F?style=for-the-badge&logo=producthunt&logoColor=white)
 
-## 🥇🏅 Competitive Programming
+<!-- ## 🥇🏅 Competitive Programming -->
 
-![Code Chef](https://img.shields.io/badge/Code_Chef-5B4638?style=for-the-badge&logoColor=white&logo=codechef)
-![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logoColor=white&logo=codeforces)
-![Geeks For Geeks](https://img.shields.io/badge/Geeks_for_Geeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)
-![HackerEarth](https://img.shields.io/badge/HackerEarth-2C3454?style=for-the-badge&logoColor=white&logo=hackerearth)
-![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logoColor=white&logo=hackerrank)
-![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logoColor=white&logo=leetcode)
+<!-- ![Code Chef](https://img.shields.io/badge/Code_Chef-5B4638?style=for-the-badge&logoColor=white&logo=codechef) -->
+<!-- ![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logoColor=white&logo=codeforces) -->
+<!-- ![Geeks For Geeks](https://img.shields.io/badge/Geeks_for_Geeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white) -->
+<!-- ![HackerEarth](https://img.shields.io/badge/HackerEarth-2C3454?style=for-the-badge&logoColor=white&logo=hackerearth) -->
+<!-- ![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logoColor=white&logo=hackerrank) -->
+<!-- ![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logoColor=white&logo=leetcode) -->
 
 ## 🛠️ Tech Stack
 
